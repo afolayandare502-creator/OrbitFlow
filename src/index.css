@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  button {
+    transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+    transition-duration: 150ms;
+  }
+
+  button:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+  }
+
+  button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 4px rgb(49 86 231 / 0.14);
+  }
+}
